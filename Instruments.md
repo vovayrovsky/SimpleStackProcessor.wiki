@@ -39,3 +39,16 @@ To do next step press **space**.
 To view memory dump press **'d'**. (this feature works not very well)
 
 To exit program press **'e'**.
+
+# Using example
+
+``` BATH
+> txt2bin.exe mov.txt
+Output filename: mom.bin
+
+> ProgSSP.exe mov.bin
+
+...                                              //Here starts program executing 
+
+>
+```
