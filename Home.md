@@ -26,7 +26,7 @@ command_value - command word value
 | pop   | 0x01   | Extracts [1]                             |           +          |
 | dup   | 0x02   | dublicates top of the stack              |           +          |
 | swap  | 0x03   | swap two upper stack elements            |           +          |
-| ftch  | 0x04   | push (mem[1])                            |           -          |
+| ftch  | 0x04   | push (mem[1])                            |           +          |
 | ftcc  | 0x05   | push (mem[command_value & 0x03FF)        |           -          |
 | jmp   | 0x10   | jmp ([1]);                               |           +          |
 | je    | 0x11   | if ([1] == 0) jmp ([2]); [2] saves       |           -          |
